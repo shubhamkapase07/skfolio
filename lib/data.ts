@@ -202,10 +202,9 @@ export const about = {
   email: "Shubhamkapase.96@gmail.com",
   phone: "+91 98341 90623",
   location: "Pune, India",
-  // EDIT ME: paste your real LinkedIn & GitHub URLs.
   socials: [
-    { label: "LinkedIn", url: "https://linkedin.com/in/yourname" },
-    { label: "GitHub", url: "https://github.com/yourname" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/shubhamkapase07/" },
+    { label: "GitHub", url: "https://github.com/shubhamkapase07" },
     { label: "Email", url: "mailto:Shubhamkapase.96@gmail.com" },
   ],
 };
