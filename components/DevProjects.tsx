@@ -105,18 +105,18 @@ export default function DevProjects() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <p className="mb-4 text-sm uppercase tracking-[0.3em] text-accent">
-            Hobby Projects
+            MLOps Projects
           </p>
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="font-display text-4xl font-bold md:text-6xl">
-            Things I&apos;ve built for fun
+            ML systems built for production
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mb-14 mt-4 max-w-lg text-ink/60">
-            Development projects I build to explore ideas and tech — hosted live
-            on Vercel.
+            End-to-end pipelines covering data ingestion, validation, training,
+            experiment tracking, model promotion and serving.
           </p>
         </Reveal>
 

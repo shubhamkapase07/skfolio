@@ -50,14 +50,14 @@ export default function Projects() {
       <div className="flex min-h-screen flex-col justify-center py-20">
         <div className="mb-12 px-6 md:px-12">
           <p className="mb-4 text-sm uppercase tracking-[0.3em] text-accent">
-            Analyst Work
+            MLOps &amp; Cloud Analysis
           </p>
           <h2 className="font-display text-4xl font-bold md:text-6xl">
-            What I&apos;ve delivered
+            From requirements to reliable delivery
           </h2>
           <p className="mt-4 max-w-lg text-ink/60">
-            Business analysis work from my professional roles — research,
-            documentation and process design.
+            Cloud, platform and process analysis that supports scalable,
+            measurable and well-governed digital systems.
           </p>
         </div>
 

@@ -17,7 +17,7 @@ export default function Resume() {
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="mb-12 text-center font-display text-4xl font-bold md:text-6xl">
-            Take a closer look
+            Explore my MLOps profile
           </h2>
         </Reveal>
 

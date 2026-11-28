@@ -14,11 +14,12 @@ export default function About() {
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="max-w-4xl font-display text-3xl font-medium leading-tight md:text-5xl">
-            {about.role} who turns tangled requirements into clear docs,
-            research and decisions —
+            {about.role} who connects ML workflows, cloud infrastructure
+            and business needs —
             <span className="text-ink/40">
               {" "}
-              bridging stakeholders, developers and QA to ship the right thing.
+              translating requirements into reproducible pipelines, measurable
+              acceptance criteria and production-ready delivery.
             </span>
           </h2>
         </Reveal>

@@ -15,42 +15,42 @@ export type Project = {
 // ─────────────────────────────────────────────────────────────
 export const projects: Project[] = [
   {
-    title: "Multi-Cloud Cost & Feasibility Analysis",
+    title: "ML Platform Cost & Feasibility",
     description:
-      "Analyzed 50+ services across AWS, Azure & GCP to define scalable, cost-effective deployment strategies.",
-    tags: ["AWS", "Azure", "GCP", "Cost Optimization"],
+      "Evaluated 50+ cloud services across AWS, Azure and GCP to define scalable infrastructure, deployment and cost strategies for an enterprise platform.",
+    tags: ["AWS", "Azure", "GCP", "Cloud Cost"],
     year: "2025",
     accent: "#6b4dff",
   },
   {
-    title: "Enterprise Storage Competitive Study",
+    title: "ML Storage Platform Study",
     description:
-      "Benchmarked 8+ platforms — Citrix, CloudFuze, Snowflake, Egnyte & more — on pricing, features and deployment.",
-    tags: ["Market Research", "Competitive Analysis"],
+      "Benchmarked enterprise storage platforms on deployment, pricing, integration, security and operational fit to support data and model-serving decisions.",
+    tags: ["Competitive Analysis", "Architecture", "Data Platforms"],
     year: "2025",
     accent: "#ff5c8a",
   },
   {
-    title: "Secure Cloud Storage Architecture",
+    title: "Secure Cloud Architecture",
     description:
-      "Researched Hyperledger Fabric, IPFS & OpenZFS to shape a secure, distributed cloud-storage platform.",
-    tags: ["Blockchain", "IPFS", "Architecture"],
+      "Researched distributed storage technologies and security constraints to shape a resilient, auditable cloud architecture for sensitive business workloads.",
+    tags: ["Security", "Distributed Systems", "Architecture"],
     year: "2025",
     accent: "#4fd1ff",
   },
   {
-    title: "HRMS Platform Documentation",
+    title: "ML Product Requirements & Validation",
     description:
-      "Authored 100+ user stories, 250+ test cases and full functional docs, aligning stakeholders, devs & QA.",
-    tags: ["User Stories", "Test Cases", "UAT"],
+      "Authored 100+ user stories, 250+ test cases and end-to-end functional documentation, aligning stakeholders, developers and QA around measurable acceptance criteria.",
+    tags: ["User Stories", "Test Cases", "Acceptance Criteria"],
     year: "2025",
     accent: "#ffb020",
   },
   {
-    title: "OSL Strategy Funnels",
+    title: "AI Workflow Process Design",
     description:
-      "Designed business workflows for lead-gen, sales, payment and team-management funnels, end to end.",
-    tags: ["Process Mapping", "Workflows"],
+      "Mapped lead, sales, payment and team workflows end to end, defining process inputs, outputs, exceptions and integration points for scalable digital operations.",
+    tags: ["Process Mapping", "Workflow Analysis", "Automation"],
     year: "2024",
     accent: "#6b4dff",
   },
@@ -81,25 +81,22 @@ export const devProjects: Project[] = [
     year: "2025",
     accent: "#4fd1ff",
   },
-  // ── Mock projects — replace with your real analyst tools/dashboards ──
   {
-    title: "Sales KPI Dashboard",
+    title: "Policy-Predilytics",
     description:
-      "An interactive Tableau dashboard that turns raw sales data into KPI trends, cohort views and forecasts for faster decisions.",
-    tags: ["Tableau", "SQL", "Dashboards"],
-    live: "https://your-dashboard.vercel.app",
-    source: "https://github.com/yourname/kpi-dashboard",
-    year: "2024",
+      "End-to-end MLOps pipeline predicting vehicle insurance cross-sell response. It ingests 381K MongoDB records, validates and transforms data, handles class imbalance, compares candidate and production models, and promotes better models to AWS S3.",
+    tags: ["Python", "Random Forest", "MongoDB", "AWS S3", "Docker", "FastAPI", "GitHub Actions"],
+    source: "https://github.com/shubhamkapase07/Policy.Predilytics",
+    year: "2025",
     accent: "#ff5c8a",
   },
   {
-    title: "Market Research Automator",
+    title: "Sentiment Analysis MLOps Pipeline",
     description:
-      "A Python tool that scrapes competitor pricing & features, then generates a comparison report with charts and insights.",
-    tags: ["Python", "Web Scraping", "Analytics"],
-    live: "https://your-research-tool.vercel.app",
-    source: "https://github.com/yourname/market-research",
-    year: "2023",
+      "Reproducible NLP pipeline using DVC stages, MLflow experiment tracking and a staged model registry. GitHub Actions runs training and tests, promotes approved versions to production, and exposes predictions with Flask metrics.",
+    tags: ["DVC", "MLflow", "DagsHub", "Flask", "Docker", "Prometheus", "GitHub Actions"],
+    source: "https://github.com/shubhamkapase07/Capstone",
+    year: "2025",
     accent: "#4fd1ff",
   },
 ];
@@ -141,54 +138,60 @@ export const journey: Milestone[] = [
     building: "university",
   },
   {
-    year: "Jun 2024 — Present",
-    title: "Founder & Freelance Consultant",
-    place: "PP Freelance",
+    year: "Dec 2024 — Aug 2025",
+    title: "Business Analyst (Contractual)",
+    place: "DataChain Nexus · UAE Client · Remote",
     description:
-      "Business analysis, documentation and consulting for startups across SaaS, marketing and digital products — from proposals to process maps.",
+      "Drove cloud feasibility & cost analysis, competitive research, and 100+ user stories with 250+ test cases for an HRMS platform.",
     building: "work",
   },
   {
-    year: "Dec 2024 — Aug 2025",
-    title: "Business Analyst",
-    place: "DataChain Nexus · UAE Client (Remote)",
+    year: "Mar 2025 — May 2025",
+    title: "Web Developer",
+    place: "iBase Electrosoft LLP · Onsite",
     description:
-      "Drove cloud feasibility & cost analysis, competitive research, and 100+ user stories with 250+ test cases for an HRMS platform.",
+      "Built and enhanced responsive web interfaces, translated technical requirements into functional components, and performed debugging, troubleshooting, functional testing, and implementation improvements.",
     building: "work",
   },
 ];
 
 // Roles the hero typewriter cycles through. First one shows first.
 export const roles: string[] = [
-  "Business Analyst",
+  "MLOps Business Analyst",
+  "AI Product Analyst",
+  "ML Platform Analyst",
+  "Model Governance Analyst",
+  "Data & ML Analyst",
   "Product Analyst",
-  "Market Researcher",
-  "Data Storyteller",
-  "Freelance Consultant",
-  "Problem Solver",
   "Process Optimizer",
-  "Hobby Developer",
 ];
 
 export const skills: string[] = [
+  "MLOps",
+  "ML Lifecycle",
+  "Model Registry",
+  "Experiment Tracking",
+  "Data Validation",
+  "Data Pipelines",
+  "Docker",
+  "CI/CD",
+  "GitHub Actions",
+  "MLflow",
+  "DVC",
+  "Prometheus",
+  "AWS",
+  "MongoDB",
   "Business Analysis",
   "User Stories",
   "BRD / FRD / SRS",
   "Gap Analysis",
   "Process Mapping",
-  "Market Research",
-  "Competitive Analysis",
   "Test Case Design",
   "UAT",
   "SQL",
-  "Excel",
   "Python",
   "Tableau",
-  "Google Analytics",
-  "AWS",
-  "Cloud Cost Optimization",
-  "Data Visualization",
-  "KPI Analysis",
+  "Cloud Cost Analysis",
 ];
 
 // Drop your PDF at `public/resume.pdf` (or change this path).
@@ -196,9 +199,9 @@ export const resumeUrl = "/resume.pdf";
 
 export const about = {
   name: "Shubham Kapase",
-  role: "Business Analyst",
+  role: "MLOps & AI Product Analyst",
   tagline:
-    "I turn complex business needs into clear user stories, sharp market research and data-driven decisions — across SaaS and cloud platforms.",
+    "I connect ML systems, cloud infrastructure and business goals — turning stakeholder needs into validated, reproducible and production-ready AI workflows.",
   email: "Shubhamkapase.96@gmail.com",
   phone: "+91 98341 90623",
   location: "Pune, India",
