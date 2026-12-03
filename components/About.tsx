@@ -14,12 +14,11 @@ export default function About() {
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="max-w-4xl font-display text-3xl font-medium leading-tight md:text-5xl">
-            {about.role} who connects ML workflows, cloud infrastructure
-            and business needs —
+            As a {about.role}, I build reliable data pipelines —
             <span className="text-ink/40">
               {" "}
-              translating requirements into reproducible pipelines, measurable
-              acceptance criteria and production-ready delivery.
+              from ingestion and validation through cloud delivery, with
+              MLOps as a complementary skill set.
             </span>
           </h2>
         </Reveal>

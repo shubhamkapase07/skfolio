@@ -50,14 +50,14 @@ export default function Projects() {
       <div className="flex min-h-screen flex-col justify-center py-20">
         <div className="mb-12 px-6 md:px-12">
           <p className="mb-4 text-sm uppercase tracking-[0.3em] text-accent">
-            MLOps &amp; Cloud Analysis
+            Analysis &amp; Delivery Experience
           </p>
           <h2 className="font-display text-4xl font-bold md:text-6xl">
-            From requirements to reliable delivery
+            Cloud decisions, requirements, and delivery
           </h2>
           <p className="mt-4 max-w-lg text-ink/60">
-            Cloud, platform and process analysis that supports scalable,
-            measurable and well-governed digital systems.
+            Contract work in cloud feasibility, platform research and
+            cross-functional delivery complements my hands-on engineering projects.
           </p>
         </div>
 

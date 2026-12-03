@@ -5,7 +5,7 @@ import Reveal from "./Reveal";
 import Magnetic from "./Magnetic";
 
 export default function Resume() {
-  const fileName = `${about.name.replace(/\s+/g, "_")}_Resume.pdf`;
+  const fileName = `${about.name.replace(/\s+/g, "_")}_Data_Engineer_MLOps_Resume.pdf`;
 
   return (
     <section id="resume" className="relative w-full py-32 md:py-48">
@@ -17,7 +17,7 @@ export default function Resume() {
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="mb-12 text-center font-display text-4xl font-bold md:text-6xl">
-            Explore my MLOps profile
+            Data Engineering &amp; MLOps résumé
           </h2>
         </Reveal>
 

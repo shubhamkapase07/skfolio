@@ -9,50 +9,42 @@ export type Project = {
 };
 
 // ─────────────────────────────────────────────────────────────
-// SELECTED WORK — case studies from your Business Analyst roles.
+// SELECTED WORK — analysis and delivery experience from your Business Analyst role.
 // `live`/`source` are optional; add a URL if a piece is public
 // (e.g. a hosted dashboard or write-up you want linked in your resume).
 // ─────────────────────────────────────────────────────────────
 export const projects: Project[] = [
   {
-    title: "ML Platform Cost & Feasibility",
+    title: "Cloud Service Feasibility",
     description:
-      "Evaluated 50+ cloud services across AWS, Azure and GCP to define scalable infrastructure, deployment and cost strategies for an enterprise platform.",
-    tags: ["AWS", "Azure", "GCP", "Cloud Cost"],
+      "Analyzed 50+ services across AWS, Azure and GCP to assess infrastructure options, feasibility and cost.",
+    tags: ["AWS", "Azure", "GCP", "Cloud Cost Analysis"],
     year: "2025",
     accent: "#6b4dff",
   },
   {
-    title: "ML Storage Platform Study",
+    title: "Data Platform & Storage Research",
     description:
-      "Benchmarked enterprise storage platforms on deployment, pricing, integration, security and operational fit to support data and model-serving decisions.",
-    tags: ["Competitive Analysis", "Architecture", "Data Platforms"],
+      "Compared 8+ platforms, including Snowflake, and researched Hyperledger Fabric, IPFS and OpenZFS to inform cloud-storage architecture discussions.",
+    tags: ["Snowflake", "Platform Research", "Cloud Storage"],
     year: "2025",
     accent: "#ff5c8a",
   },
   {
-    title: "Secure Cloud Architecture",
+    title: "Requirements, Testing & UAT",
     description:
-      "Researched distributed storage technologies and security constraints to shape a resilient, auditable cloud architecture for sensitive business workloads.",
-    tags: ["Security", "Distributed Systems", "Architecture"],
+      "Authored 100+ user stories and acceptance criteria, designed 250+ test cases, and supported UAT with developers and QA for an HRMS platform.",
+    tags: ["Requirements", "Test Cases", "UAT"],
     year: "2025",
     accent: "#4fd1ff",
   },
   {
-    title: "ML Product Requirements & Validation",
+    title: "Business Workflow Analysis",
     description:
-      "Authored 100+ user stories, 250+ test cases and end-to-end functional documentation, aligning stakeholders, developers and QA around measurable acceptance criteria.",
-    tags: ["User Stories", "Test Cases", "Acceptance Criteria"],
-    year: "2025",
-    accent: "#ffb020",
-  },
-  {
-    title: "AI Workflow Process Design",
-    description:
-      "Mapped lead, sales, payment and team workflows end to end, defining process inputs, outputs, exceptions and integration points for scalable digital operations.",
-    tags: ["Process Mapping", "Workflow Analysis", "Automation"],
+      "Created workflows for lead generation, sales, payments and team management for OSL Strategy.",
+    tags: ["Workflow Analysis", "Process Mapping", "Documentation"],
     year: "2024",
-    accent: "#6b4dff",
+    accent: "#ffb020",
   },
 ];
 
@@ -63,38 +55,36 @@ export const projects: Project[] = [
 // ─────────────────────────────────────────────────────────────
 export const devProjects: Project[] = [
   {
-    title: "LeadQonnect",
-    description:
-      "A Reddit-powered lead-finder that scans Reddit, X & LinkedIn, qualifies leads with Claude AI, and lets you reply, comment & DM from your own account — with campaigns, team seats, real-time alerts and an analytics dashboard.",
-    tags: ["Next.js", "Claude AI", "Reddit API", "Analytics"],
-    live: "https://leadqonnect.vercel.app/",
-    source: "https://github.com/shubhamkapase07/leadqonnect",
-    year: "2025",
-    accent: "#6b4dff",
-  },
-  {
-    title: "Empyrals — Income & Expense Analytics",
-    description:
-      "An income & expense management platform with advanced analytics — performance dashboards, investment portfolio tracking, tax-filing automation and multi-currency support.",
-    tags: ["Analytics", "Dashboards", "Fintech", "Multi-Currency"],
-    live: "https://empyrals-iem.vercel.app/",
-    year: "2025",
-    accent: "#4fd1ff",
-  },
-  {
     title: "Policy-Predilytics",
     description:
-      "End-to-end MLOps pipeline predicting vehicle insurance cross-sell response. It ingests 381K MongoDB records, validates and transforms data, handles class imbalance, compares candidate and production models, and promotes better models to AWS S3.",
-    tags: ["Python", "Random Forest", "MongoDB", "AWS S3", "Docker", "FastAPI", "GitHub Actions"],
+      "Course-based vehicle-insurance pipeline for ~381K MongoDB records, with modular ingestion, validation, transformation, training and evaluation. Used SMOTEENN and a champion-challenger F1 check; stored models in S3, served predictions with FastAPI and Docker, and deployed to ECR/EKS with GitHub Actions tests.",
+    tags: ["Python", "MongoDB", "AWS S3", "FastAPI", "Docker", "ECR", "EKS"],
     source: "https://github.com/shubhamkapase07/Policy.Predilytics",
     year: "2025",
     accent: "#ff5c8a",
   },
   {
+    title: "Empyrals — Income & Expense Analytics",
+    description:
+      "Contributed to 6+ modules spanning income and expenses, portfolio, tax reporting, multi-currency and analytics. The platform includes authentication, REST APIs and deployment.",
+    tags: ["Analytics", "REST APIs", "Fintech", "Multi-Currency"],
+    live: "https://empyrals-iem.vercel.app/",
+    year: "2025",
+    accent: "#4fd1ff",
+  },
+  {
+    title: "Kubernetes & Observability Lab",
+    description:
+      "Deployed Flask apps on Minikube with Kubernetes Deployments, Services, replicas and resource limits. Installed Prometheus and Grafana with Helm and built a custom metrics endpoint using simulated data.",
+    tags: ["Kubernetes", "Minikube", "Helm", "Prometheus", "Grafana"],
+    year: "2025",
+    accent: "#6b4dff",
+  },
+  {
     title: "Sentiment Analysis MLOps Pipeline",
     description:
-      "Reproducible NLP pipeline using DVC stages, MLflow experiment tracking and a staged model registry. GitHub Actions runs training and tests, promotes approved versions to production, and exposes predictions with Flask metrics.",
-    tags: ["DVC", "MLflow", "DagsHub", "Flask", "Docker", "Prometheus", "GitHub Actions"],
+      "Guided capstone with a reproducible DVC pipeline, MLflow experiment tracking on DagsHub, and model-registry promotion. Added GitHub Actions model and Flask tests, Docker, Prometheus metrics, and AWS S3/ECR/EKS deployment.",
+    tags: ["DVC", "MLflow", "DagsHub", "Docker", "GitHub Actions", "AWS"],
     source: "https://github.com/shubhamkapase07/Capstone",
     year: "2025",
     accent: "#4fd1ff",
@@ -139,10 +129,10 @@ export const journey: Milestone[] = [
   },
   {
     year: "Dec 2024 — Aug 2025",
-    title: "Business Analyst (Contractual)",
+    title: "Business Analyst (Contract, Remote)",
     place: "DataChain Nexus · UAE Client · Remote",
     description:
-      "Drove cloud feasibility & cost analysis, competitive research, and 100+ user stories with 250+ test cases for an HRMS platform.",
+      "Gathered requirements, authored 100+ user stories and 250+ test cases, supported UAT, and analyzed 50+ cloud services across AWS, Azure and GCP.",
     building: "work",
   },
   {
@@ -157,41 +147,46 @@ export const journey: Milestone[] = [
 
 // Roles the hero typewriter cycles through. First one shows first.
 export const roles: string[] = [
-  "MLOps Business Analyst",
-  "AI Product Analyst",
-  "ML Platform Analyst",
-  "Model Governance Analyst",
-  "Data & ML Analyst",
-  "Product Analyst",
-  "Process Optimizer",
+  "Data Engineer",
+  "Analytics Engineer",
+  "Cloud Data Engineer",
+  "Data Platform Engineer",
+  "MLOps Engineer",
 ];
 
 export const skills: string[] = [
-  "MLOps",
-  "ML Lifecycle",
-  "Model Registry",
-  "Experiment Tracking",
-  "Data Validation",
+  "SQL (MySQL)",
+  "Python",
+  "Pandas",
+  "Apache Airflow",
+  "Snowflake",
+  "Apache Spark",
+  "Hive",
+  "Kafka",
+  "AWS Glue",
+  "Athena",
+  "Redshift",
+  "MongoDB",
   "Data Pipelines",
+  "Data Integration",
+  "Data Transformation",
+  "Data Quality",
+  "AWS S3",
+  "AWS ECR & EKS",
   "Docker",
-  "CI/CD",
+  "Kubernetes",
+  "Helm",
   "GitHub Actions",
   "MLflow",
   "DVC",
-  "Prometheus",
-  "AWS",
-  "MongoDB",
-  "Business Analysis",
-  "User Stories",
-  "BRD / FRD / SRS",
-  "Gap Analysis",
-  "Process Mapping",
-  "Test Case Design",
-  "UAT",
-  "SQL",
-  "Python",
+  "DagsHub",
+  "Prometheus & Grafana",
+  "FastAPI & Flask",
+  "Power BI",
   "Tableau",
-  "Cloud Cost Analysis",
+  "Excel & Google Sheets",
+  "Azure & GCP",
+  "Requirements & UAT",
 ];
 
 // Drop your PDF at `public/resume.pdf` (or change this path).
@@ -199,9 +194,9 @@ export const resumeUrl = "/resume.pdf";
 
 export const about = {
   name: "Shubham Kapase",
-  role: "MLOps & AI Product Analyst",
+  role: "Entry-level Data Engineer",
   tagline:
-    "I connect ML systems, cloud infrastructure and business goals — turning stakeholder needs into validated, reproducible and production-ready AI workflows.",
+    "Entry-level Data Engineer with a B.E. in Information Technology, building data pipelines with Python, SQL and cloud tools. MLOps and DevOps are complementary strengths.",
   email: "Shubhamkapase.96@gmail.com",
   phone: "+91 98341 90623",
   location: "Pune, India",

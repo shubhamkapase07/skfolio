@@ -105,18 +105,18 @@ export default function DevProjects() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <p className="mb-4 text-sm uppercase tracking-[0.3em] text-accent">
-            MLOps Projects
+            Data Engineering Projects
           </p>
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="font-display text-4xl font-bold md:text-6xl">
-            ML systems built for production
+            From raw data to useful systems
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mb-14 mt-4 max-w-lg text-ink/60">
-            End-to-end pipelines covering data ingestion, validation, training,
-            experiment tracking, model promotion and serving.
+            A course-based data pipeline leads the portfolio, with analytics,
+            Kubernetes and a focused MLOps capstone as complementary work.
           </p>
         </Reveal>
 

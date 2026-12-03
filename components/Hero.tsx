@@ -75,7 +75,7 @@ export default function Hero() {
         <div className="hero-cta mt-10 flex items-center justify-center gap-4">
           <Magnetic>
             <a
-              href="#work"
+              href="#projects"
               className="inline-block rounded-full bg-accent px-8 py-4 font-medium text-bg shadow-lg shadow-accent/25 transition-colors"
             >
               View my work
